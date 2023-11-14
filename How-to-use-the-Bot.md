@@ -48,5 +48,7 @@ The bot is designed to listen to RSS feeds based on specific user-defined tags i
 - **Description:** Removes a specified tag from the bot's tracking list.
 - **Usage:** `/tagsdelete <tag>`
 
+
 **Note:** The bot operates exclusively within group chats and cannot be used for private conversations.
+
 **Note:** You need to use `/start` before anything else
