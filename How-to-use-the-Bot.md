@@ -4,6 +4,10 @@ The bot is designed to listen to RSS feeds based on specific user-defined tags i
 
 ## Available Commands
 
+### /help
+- **Description:** Will display all the information about the bot
+- **Usage:** `/help`
+
 ### /hello
 - **Description:** Initiates a greeting message from the bot.
 - **Usage:** `/hello`
@@ -45,3 +49,4 @@ The bot is designed to listen to RSS feeds based on specific user-defined tags i
 - **Usage:** `/tagsdelete <tag>`
 
 **Note:** The bot operates exclusively within group chats and cannot be used for private conversations.
+**Note:** You need to use `/start` before anything else
